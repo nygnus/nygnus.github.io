@@ -1,1 +1,0 @@
-# nygnus.github.io
